@@ -10,6 +10,7 @@ Each problem is one file, `p{id}_{name}.py`, with its local tests below the
 <!-- solutions:start -->
 | # | Problem | Difficulty | Solution |
 |--:|---------|------------|----------|
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) |  | [p1_two_sum.py](p1_two_sum.py) |
 <!-- solutions:end -->
 
 ## Setup
