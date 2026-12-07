@@ -8,6 +8,8 @@ Each problem is one file, `p{id}_{name}.py`, with its local tests below the
 ## Solutions
 
 <!-- solutions:start -->
+| # | Problem | Difficulty | Solution |
+|--:|---------|------------|----------|
 <!-- solutions:end -->
 
 ## Setup
