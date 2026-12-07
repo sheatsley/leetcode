@@ -1,0 +1,28 @@
+name: readme
+
+on:
+  push:
+    branches: [main]
+    paths: ["p*_*.py", "scripts/update_readme.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: rebuild solutions table
+        run: python scripts/update_readme.py
+      - name: commit README if it changed
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "readme: update solutions table"
+          git push

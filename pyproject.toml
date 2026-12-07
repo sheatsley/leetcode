@@ -1,0 +1,8 @@
+[tool.ruff]
+# names LeetCode's runner provides without an import (see conftest.py)
+builtins = ["List", "Optional", "Dict", "Set", "Tuple", "ListNode", "TreeNode"]
+
+[tool.pytest.ini_options]
+# solution files hold their own tests below the "@lc code=end" marker
+python_files = ["p*_*.py"]
+addopts = "-q"
